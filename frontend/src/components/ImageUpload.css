@@ -1,0 +1,100 @@
+.image-upload {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  margin: 1.5rem 0;
+}
+
+.image-upload h3 {
+  margin-bottom: 1rem;
+  color: #2d3436;
+}
+
+.upload-input-group {
+  position: relative;
+  margin-bottom: 1rem;
+}
+
+.upload-input-group input {
+  display: none;
+}
+
+.upload-input-group label {
+  display: block;
+  padding: 1rem;
+  border: 2px dashed #667eea;
+  border-radius: 8px;
+  text-align: center;
+  cursor: pointer;
+  background-color: #f8f9ff;
+  font-weight: 500;
+  color: #667eea;
+  transition: all 0.3s ease;
+}
+
+.upload-input-group label:hover {
+  background-color: #f0f3ff;
+  border-color: #764ba2;
+}
+
+.preview-container {
+  margin-top: 1rem;
+  text-align: center;
+}
+
+.preview-image {
+  max-width: 100%;
+  max-height: 300px;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.preview-container button {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.preview-container button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+}
+
+.preview-container button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.uploaded-container {
+  margin-top: 1rem;
+  padding: 1rem;
+  background-color: #e8f5e9;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.uploaded-container p {
+  color: #2e7d32;
+  margin-bottom: 0.5rem;
+}
+
+.uploaded-image {
+  max-width: 100%;
+  max-height: 200px;
+  border-radius: 6px;
+}
+
+.error-message {
+  background-color: #ffebee;
+  color: #c62828;
+  padding: 0.75rem;
+  border-radius: 5px;
+  margin-bottom: 1rem;
+}

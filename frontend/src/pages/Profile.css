@@ -1,0 +1,117 @@
+.profile {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.profile-container {
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.profile-container h1 {
+  margin-bottom: 1.5rem;
+  color: #2d3436;
+  font-size: 2rem;
+}
+
+.profile-card {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 2px solid #f5f7fa;
+}
+
+.profile-avatar {
+  font-size: 4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100px;
+  height: 100px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 50%;
+}
+
+.profile-info {
+  flex: 1;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.info-row label {
+  font-weight: bold;
+  color: #666;
+}
+
+.info-row span {
+  color: #2d3436;
+}
+
+.role-badge {
+  padding: 0.4rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+.role-user {
+  background-color: #e3f2fd;
+  color: #1565c0;
+}
+
+.role-admin {
+  background-color: #ffebee;
+  color: #c62828;
+}
+
+.status-badge {
+  padding: 0.4rem 0.8rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+.status-badge.active {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+
+.profile-stats {
+  background-color: #f5f7fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+}
+
+.profile-stats h2 {
+  margin-bottom: 1rem;
+  color: #2d3436;
+}
+
+.profile-stats p {
+  color: #666;
+  margin: 0.5rem 0;
+  line-height: 1.8;
+}
+
+@media (max-width: 480px) {
+  .profile-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1rem;
+  }
+
+  .info-row {
+    justify-content: center;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
